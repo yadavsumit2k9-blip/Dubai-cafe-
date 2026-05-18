@@ -1,0 +1,6 @@
+{
+  "name": "VETRÉ Atelier | Luxury Café",
+  "description": "An architectural sanctuary where artisanal mastery meets the pinnacle of luxury coffee craft.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
