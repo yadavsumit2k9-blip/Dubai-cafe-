@@ -21,7 +21,7 @@ export default function Reservation() {
       <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
         
         <div className="flex flex-col space-y-12 bg-gold text-black p-10 md:p-16 rounded-3xl shadow-[0_32px_64px_-16px_rgba(197,160,89,0.3)] relative overflow-hidden group">
-          <div className="absolute top-0 right-0 w-80 h-80 bg-white/10 blur-[100px] rounded-full -mr-40 -mt-40 pointer-events-none group-hover:scale-125 transition-transform duration-1000"></div>
+          <div className="absolute top-0 right-0 w-80 h-80 bg-white/10 blur-[60px] md:blur-[100px] rounded-full -mr-40 -mt-40 pointer-events-none group-hover:scale-125 transition-transform duration-1000"></div>
           
           <div className="relative z-10">
             <div className="flex justify-between items-start mb-6">

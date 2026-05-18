@@ -5,7 +5,7 @@ import { useRef } from "react";
 export default function Hero() {
   const containerRef = useRef(null);
   const { scrollY } = useScroll();
-  const y1 = useTransform(scrollY, [0, 500], [0, 200]);
+  const y1 = useTransform(scrollY, [0, 600], [0, 120]);
 
   return (
     <section ref={containerRef} className="relative min-h-screen w-full flex items-center justify-center overflow-hidden">
@@ -16,7 +16,7 @@ export default function Hero() {
       >
         <div className="absolute inset-0 bg-gradient-to-b from-luxury-black/90 via-luxury-black/40 to-luxury-black z-10 md:bg-gradient-to-b md:from-luxury-black/80 md:via-luxury-black/40 md:to-luxury-black" />
         <img
-          src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?q=80&w=2670&auto=format&fit=crop"
+          src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?q=60&w=1200&auto=format&fit=crop"
           alt="Luxury Cafe Interior"
           className="w-full h-full object-cover"
           referrerPolicy="no-referrer"
@@ -73,7 +73,7 @@ export default function Hero() {
                         className="absolute inset-0 z-0"
                     >
                         <img 
-                            src="https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=2674&auto=format&fit=crop" 
+                            src="https://images.unsplash.com/photo-1541167760496-1628856ab772?q=70&w=800&auto=format&fit=crop" 
                             className="w-full h-full object-cover opacity-40 grayscale group-hover:grayscale-0 transition-all duration-1000"
                             alt="Signature Roast"
                             referrerPolicy="no-referrer"
@@ -147,13 +147,13 @@ export default function Hero() {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 2 }}
-        className="absolute top-1/4 -left-20 w-96 h-96 bg-gold/5 blur-[120px] rounded-full pointer-events-none" 
+        className="absolute top-1/4 -left-20 w-96 h-96 bg-gold/5 blur-[80px] md:blur-[120px] rounded-full pointer-events-none" 
       />
       <motion.div 
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 2, delay: 0.5 }}
-        className="absolute bottom-1/4 -right-20 w-96 h-96 bg-gold/10 blur-[150px] rounded-full pointer-events-none" 
+        className="absolute bottom-1/4 -right-20 w-96 h-96 bg-gold/10 blur-[100px] md:blur-[150px] rounded-full pointer-events-none" 
       />
     </section>
   );

@@ -22,11 +22,11 @@ const Testimonials = () => {
                     {testimonials.map((t, i) => (
                         <motion.div 
                             key={i}
-                            initial={{ opacity: 0, scale: 0.9 }}
-                            whileInView={{ opacity: 1, scale: 1 }}
-                            viewport={{ once: true, margin: "-100px" }}
-                            transition={{ delay: i * 0.1, duration: 0.8 }}
-                            className="bg-luxury-gray/50 p-10 border border-gold/5 relative group hover:border-gold/20 transition-all will-change-transform"
+                            initial={{ opacity: 0, y: 20 }}
+                            whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: true, margin: "-50px" }}
+                            transition={{ delay: i * 0.05, duration: 0.6 }}
+                            className="bg-luxury-gray/50 p-10 border border-gold/5 relative group hover:border-gold/20 transition-all will-change-transform gpu-accelerated"
                         >
                             <p className="text-cream/70 italic font-serif text-lg mb-8 leading-relaxed">"{t.text}"</p>
                             <div className="pt-8 border-t border-gold/10">
@@ -95,7 +95,7 @@ export default function App() {
                         transition={{ delay: 0.2 }}
                         className="text-lg md:text-xl text-cream/50 leading-relaxed font-display font-light mb-16 max-w-xl"
                     >
-                        Lumina Lux was founded on a simple premise: that coffee deserves a stage as grand as its complexity. Our founders traveled to three continents to find the rarest high-altitude beans, then invited master architects to build a space that honors every drip.
+                        Vetré Atelier was founded on a simple premise: that coffee deserves a stage as grand as its complexity. Our founders traveled to three continents to find the rarest high-altitude beans, then invited master architects to build a space that honors every drip.
                     </motion.p>
                     
                     <div className="flex flex-wrap gap-12 md:gap-20">
@@ -130,10 +130,11 @@ export default function App() {
                     <div className="absolute inset-0 border border-gold/20 translate-x-12 translate-y-12 -z-10 group-hover:translate-x-8 group-hover:translate-y-8 transition-transform duration-1000"></div>
                     <div className="relative overflow-hidden rounded-sm ring-1 ring-white/10">
                         <img 
-                            src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?q=80&w=2574&auto=format&fit=crop" 
+                            src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?q=70&w=1000&auto=format&fit=crop" 
                             alt="Coffee Machine Detail"
                             className="w-full grayscale opacity-80 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-105 transition-all duration-1000"
                             referrerPolicy="no-referrer"
+                            loading="lazy"
                         />
                         <div className="absolute inset-0 bg-gradient-to-tr from-luxury-black/60 via-transparent to-transparent"></div>
                     </div>
@@ -179,23 +180,22 @@ export default function App() {
                 
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
                     {[
-                        { 
-                            id: "01", 
+                        {                             id: "01", 
                             title: "The Aroma", 
                             desc: "Notes of roasted almond and dark cocoa fill the air, a precursor to the complexity of your first sip.",
-                            img: "https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&w=2574&auto=format&fit=crop"
+                            img: "https://images.unsplash.com/photo-1511920170033-f8396924c348?q=70&w=800&auto=format&fit=crop"
                         },
                         { 
                             id: "02", 
                             title: "The Sound", 
                             desc: "The rhythmic hum of our master roastery and the soft clink of fine ceramic provide a cinematic backdrop.",
-                            img: "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=2670&auto=format&fit=crop"
+                            img: "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=70&w=800&auto=format&fit=crop"
                         },
                         { 
                             id: "03", 
                             title: "The Texture", 
                             desc: "Velvety microfoam and the warmth of hand-thrown cups create a tactile luxury you can feel.",
-                            img: "https://images.unsplash.com/photo-1459755486867-b55449bb39ff?q=80&w=2669&auto=format&fit=crop"
+                            img: "https://images.unsplash.com/photo-1459755486867-b55449bb39ff?q=70&w=800&auto=format&fit=crop"
                         }
                     ].map((item, idx) => (
                         <motion.div 
@@ -228,10 +228,10 @@ export default function App() {
         <section className="relative h-[85vh] flex items-center justify-center overflow-hidden border-y border-white/5">
             <div className="absolute inset-0 z-0">
                 <motion.img 
-                    initial={{ scale: 1.25, rotate: -2 }}
-                    whileInView={{ scale: 1, rotate: 0 }}
-                    transition={{ duration: 6, ease: "easeOut" }}
-                    src="https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&w=2574&auto=format&fit=crop" 
+                    initial={{ scale: 1.1 }}
+                    whileInView={{ scale: 1 }}
+                    transition={{ duration: 4, ease: "easeOut" }}
+                    src="https://images.unsplash.com/photo-1511920170033-f8396924c348?q=70&w=1600&auto=format&fit=crop" 
                     loading="lazy"
                     className="w-full h-full object-cover opacity-20 grayscale transition-all duration-[3000ms] hover:opacity-40 hover:grayscale-0 cursor-crosshair"
                     referrerPolicy="no-referrer"
@@ -239,8 +239,8 @@ export default function App() {
                 <div className="absolute inset-0 bg-gradient-to-t from-luxury-black via-luxury-black/40 to-luxury-black"></div>
                 
                 {/* Dynamic blur blobs */}
-                <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-gold/5 blur-[120px] rounded-full animate-pulse"></div>
-                <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-warm-orange/5 blur-[120px] rounded-full animate-pulse" style={{ animationDelay: '2s' }}></div>
+                <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-gold/5 blur-[80px] md:blur-[120px] rounded-full animate-pulse"></div>
+                <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-warm-orange/5 blur-[80px] md:blur-[120px] rounded-full animate-pulse" style={{ animationDelay: '2s' }}></div>
             </div>
             <div className="relative z-10 text-center max-w-4xl px-6">
                 <motion.div 

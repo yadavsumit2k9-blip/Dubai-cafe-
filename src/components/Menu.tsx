@@ -124,11 +124,11 @@ export default function Menu() {
         <div className="mt-24 relative h-[600px] rounded-sm overflow-hidden">
              <div className="absolute inset-0 bg-gradient-to-t from-luxury-black via-transparent to-transparent z-10"></div>
              <motion.img 
-                initial={{ scale: 1.1 }}
+                initial={{ scale: 1.05 }}
                 whileInView={{ scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ duration: 1.5, ease: "easeOut" }}
-                src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=2694&auto=format&fit=crop" 
+                src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=70&w=1200&auto=format&fit=crop" 
                 loading="lazy"
                 className="w-full h-full object-cover grayscale-[0.2] contrast-125 will-change-transform"
                 referrerPolicy="no-referrer"

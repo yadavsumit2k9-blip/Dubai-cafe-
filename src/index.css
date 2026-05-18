@@ -88,12 +88,17 @@ html, body {
 
 @media (max-width: 768px) {
   .glass, .glass-gold {
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
   }
   
-  .text-glow {
+  .text-glow, .shadow-gold-glow {
     text-shadow: none;
+    box-shadow: none;
+  }
+
+  .glow-heavy {
+    filter: none;
   }
 }
 
@@ -101,6 +106,7 @@ html, body {
   transform: translateZ(0);
   backface-visibility: hidden;
   perspective: 1000px;
+  will-change: transform;
 }
 
 .gold-gradient {

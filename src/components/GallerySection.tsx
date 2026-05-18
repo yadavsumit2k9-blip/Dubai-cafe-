@@ -1,12 +1,12 @@
 import { motion } from "motion/react";
 
 const GALLERY_IMAGES = [
-  "https://images.unsplash.com/photo-1507133750040-4a8f57021571?q=80&w=2574&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1521017432531-fbd92d768814?q=80&w=2670&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=2670&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1559925393-8be0ec4767c8?q=80&w=2671&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&w=2574&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?q=80&w=2669&auto=format&fit=crop"
+  "https://images.unsplash.com/photo-1507133750040-4a8f57021571?q=60&w=600&auto=format&fit=crop",
+  "https://images.unsplash.com/photo-1521017432531-fbd92d768814?q=60&w=600&auto=format&fit=crop",
+  "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=60&w=600&auto=format&fit=crop",
+  "https://images.unsplash.com/photo-1559925393-8be0ec4767c8?q=60&w=600&auto=format&fit=crop",
+  "https://images.unsplash.com/photo-1511920170033-f8396924c348?q=60&w=600&auto=format&fit=crop",
+  "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?q=60&w=600&auto=format&fit=crop"
 ];
 
 export default function Gallery() {
