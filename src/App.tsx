@@ -10,7 +10,7 @@ import { Quote } from "lucide-react";
 const Testimonials = () => {
     const testimonials = [
         { name: "Julian Vane", role: "Coffee Connoisseur", text: "The Obsidian Cold Brew is unlike anything I've tasted. An architectural masterpiece in liquid form." },
-        { name: "Elena Rossi", role: "Food Critic", text: "Lumina Lux isn't just a café, it's a statement. The attention to detail in the Gilded Croissant is staggering." },
+        { name: "Elena Rossi", role: "Food Critic", text: "Vetré Atelier isn't just a café, it's a statement. The attention to detail in the Gilded Croissant is staggering." },
         { name: "Marcus Thorne", role: "Regular", text: "I come for the coffee but stay for the ambiance. It feels like stepping into another world entirely." }
     ];
 
@@ -207,7 +207,7 @@ export default function App() {
                             className="group"
                         >
                             <div className="relative h-64 md:h-80 mb-8 overflow-hidden rounded-2xl ring-1 ring-white/10 group-hover:ring-gold/30 transition-all duration-700">
-                                <img src={item.img} loading="lazy" className="w-full h-full object-cover grayscale opacity-50 group-hover:opacity-100 group-hover:grayscale-0 group-hover:scale-110 transition-all duration-1000" alt={item.title} />
+                                <img src={item.img} loading="lazy" referrerPolicy="no-referrer" className="w-full h-full object-cover grayscale opacity-50 group-hover:opacity-100 group-hover:grayscale-0 group-hover:scale-110 transition-all duration-1000" alt={item.title} />
                                 <div className="absolute inset-0 bg-gradient-to-t from-luxury-black/60 to-transparent"></div>
                                 <div className="absolute bottom-6 left-6">
                                     <span className="text-gold font-serif text-2xl">{item.id}.</span>

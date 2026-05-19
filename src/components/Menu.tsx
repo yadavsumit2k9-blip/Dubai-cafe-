@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { motion } from "motion/react";
 
 const MENU_CATEGORIES = [
@@ -28,6 +29,19 @@ const MENU_CATEGORIES = [
 ];
 
 export default function Menu() {
+  const [downloadStatus, setDownloadStatus] = useState("Download Full Menu");
+
+  const handleDownload = () => {
+    setDownloadStatus("Preparing...");
+    setTimeout(() => {
+      setDownloadStatus("Downloading...");
+      setTimeout(() => {
+        setDownloadStatus("Menu Downloaded");
+        setTimeout(() => setDownloadStatus("Download Full Menu"), 3000);
+      }, 1500);
+    }, 800);
+  };
+
   return (
     <section id="menu" className="py-24 md:py-32 bg-luxury-black relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-6">
@@ -136,20 +150,10 @@ export default function Menu() {
              <div className="absolute bottom-12 left-12 z-20">
                 <p className="text-4xl md:text-6xl font-serif font-light text-cream mb-4">Crafting the <br /> <span className="italic text-gold">Exceptional</span></p>
                 <button 
-                  onClick={() => {
-                    const btn = document.activeElement as HTMLElement;
-                    if (btn) {
-                        const originalText = btn.innerText;
-                        btn.innerText = "Downloading...";
-                        setTimeout(() => {
-                           btn.innerText = "Check your folder";
-                           setTimeout(() => btn.innerText = originalText, 3000);
-                        }, 1500);
-                    }
-                  }}
+                  onClick={handleDownload}
                   className="text-xs uppercase tracking-[0.4em] text-gold border-b border-gold pb-2 hover:tracking-[0.6em] transition-all"
                 >
-                  Download Full Menu
+                  {downloadStatus}
                 </button>
              </div>
         </div>
